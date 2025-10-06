@@ -1,5 +1,5 @@
 """
-CLASIFICADOR DE IMÁGENES SÚPER SIMPLE (versión mejorada)
+CLASIFICADOR DE IMÁGENES
 =========================================================
 1. Crea carpetas con nombres de clases dentro de 'datos/'
 2. Pon fotos en cada carpeta (mínimo 10 por clase)
