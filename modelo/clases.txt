@@ -1,0 +1,5 @@
+autos
+aviones
+gatos
+pajaros
+perros
